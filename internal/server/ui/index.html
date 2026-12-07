@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>sealfs</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="sealfs home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs><radialGradient id="wax" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#f7d27a"/><stop offset=".55" stop-color="#d79b34"/><stop offset="1" stop-color="#8a5a16"/></radialGradient></defs>
+          <path d="M20 2l4 3 5-1 2 4 5 2-1 5 3 4-3 4 1 5-5 2-2 4-5-1-4 3-4-3-5 1-2-4-5-2 1-5-3-4 3-4-1-5 5-2 2-4 5 1z" fill="url(#wax)"/>
+          <circle cx="20" cy="20" r="10" fill="none" stroke="#5c3a0b" stroke-opacity=".55" stroke-width="1.4"/>
+          <path d="M15 21.5l3.4 3.4L25.5 16" fill="none" stroke="#3f2706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">seal<b>fs</b></span>
+      </a>
+
+      <nav class="nav" aria-label="Pages">
+        <p class="nav-label">Integrity</p>
+        <a href="#/overview" data-page="overview"><svg viewBox="0 0 24 24"><path d="M4 13h6V4H4zm0 7h6v-5H4zm10 0h6v-9h-6zm0-16v5h6V4z"/></svg><span>Overview</span></a>
+        <a href="#/chain" data-page="chain"><svg viewBox="0 0 24 24"><path d="M9 7H6a5 5 0 0 0 0 10h3M15 7h3a5 5 0 0 1 0 10h-3M8 12h8"/></svg><span>Chain</span></a>
+        <a href="#/tree" data-page="tree"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9M12 3v9h9a9 9 0 0 0-9-9z"/></svg><span>File tree</span></a>
+        <p class="nav-label">Investigate</p>
+        <a href="#/changes" data-page="changes"><svg viewBox="0 0 24 24"><path d="M12 3 3 19h18zM12 10v4m0 3v.01"/></svg><span>Changes</span><em class="nav-count" id="nav-changes">0</em></a>
+        <a href="#/drift" data-page="drift"><svg viewBox="0 0 24 24"><path d="M4 7h10M4 12h16M4 17h7M17 4l3 3-3 3"/></svg><span>Drift</span></a>
+        <a href="#/policy" data-page="policy"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Policy</span></a>
+        <a href="#/attack" data-page="attack"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zm6 0h4v9h-4zm6 0h4v6h-4z"/></svg><span>ATT&amp;CK</span></a>
+        <p class="nav-label">System</p>
+        <a href="#/about" data-page="about"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6m0-9v.01"/></svg><span>About</span></a>
+      </nav>
+
+      <div class="side-foot">
+        <div class="live" id="live"><i></i><span>connecting</span></div>
+        <div class="foot-row"><span>head</span><code id="head">-</code></div>
+        <div class="foot-row"><span>scans</span><b id="scans">0</b></div>
+        <div class="mode" id="mode">-</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Overview</h1>
+          <p id="page-sub" class="sub">-</p>
+        </div>
+        <div class="top-right">
+          <span class="chip" id="root-chip">-</span>
+          <a class="seal-pill" id="seal-pill" href="#/chain"><i></i><span>chain</span><b>-</b></a>
+        </div>
+      </header>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <div class="toast-stack" id="toasts" aria-live="assertive"></div>
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="viz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
