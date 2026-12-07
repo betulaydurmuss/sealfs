@@ -1,0 +1,15 @@
+# Loopback demo: the container listens on all of its own interfaces, but the
+# port is published on the host's loopback only.
+services:
+  sealfs:
+    build:
+      context: ..
+    image: sealfs:local
+    environment:
+      SEALFS_TOKEN: ${SEALFS_TOKEN:-change-me}
+    ports:
+      - "127.0.0.1:8742:8742"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
