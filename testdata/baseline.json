@@ -1,0 +1,403 @@
+{
+  "root": "/srv/demo-host",
+  "taken": "2026-11-28T09:00:00Z",
+  "digest": "a28b7bc3fd06318b1a435a69a6c916c7b45d708df0575121a83d2abfd368592d",
+  "entries": [
+    {
+      "path": "etc",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/cron.d",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/cron.d/logrotate",
+      "size": 56,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "bb5c392c09c7379ee7a787bdf73ef5909101107a173dcb5d1fe4976e98b6033c"
+    },
+    {
+      "path": "etc/crontab",
+      "size": 60,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "b5cd6976ce6e627a80e76a56b779d6566b3fc2bce6e93382648c8bffaf531124"
+    },
+    {
+      "path": "etc/group",
+      "size": 26,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "52b287df80b8d37d96d63228b50710a2dcf571fdd0f7e1434b89674db76588d3"
+    },
+    {
+      "path": "etc/hostname",
+      "size": 7,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "2864348e5ceff750c7a4b5c826c9ffaff7ac06eb4f4ebd4454ec04ecedd7bab6"
+    },
+    {
+      "path": "etc/hosts",
+      "size": 38,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "1d4c604c3254c3987c4b0a3011fedf1b032c6065c3d0baa2fdbebf61ee1cbcda"
+    },
+    {
+      "path": "etc/nginx",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/nginx/nginx.conf",
+      "size": 58,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "825d6fa70d9173b6d25f12ff0b53945ff755fa8990c76c53aa38323a8e6774bc"
+    },
+    {
+      "path": "etc/passwd",
+      "size": 116,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "671eecd0ff0442c60a7875f113a4f6cd06151d4eac75d540e71d32891aead9af"
+    },
+    {
+      "path": "etc/shadow",
+      "size": 81,
+      "mode": 416,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "5825c42e1e571c00b1c6d702a982e27ad11f9e12b8d641f4391d61e243d97130"
+    },
+    {
+      "path": "etc/ssh",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/ssh/sshd_config",
+      "size": 53,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "87e95e7564445110057c3e0563e80077ccdab840ac81fccc5e66aaef991bb298"
+    },
+    {
+      "path": "etc/sudoers",
+      "size": 74,
+      "mode": 288,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "8212c47dbef65b1c62dd35b1e47e0e75cc0d343efa68fd74397fd26a70c0a407"
+    },
+    {
+      "path": "etc/sudoers.d",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/sudoers.d/README",
+      "size": 21,
+      "mode": 288,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "2df3c4f336280c84ba57763ba0dd7c0292276112e48b1417e89bfa870bd6f6d9"
+    },
+    {
+      "path": "etc/systemd",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/systemd/system",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "etc/systemd/system/nginx.service",
+      "size": 36,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "8fe842c958035dbbf2417850016ba06d0564481cddf90eba8077e1473ea52e1e"
+    },
+    {
+      "path": "home",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "home/alice",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "home/alice/.bashrc",
+      "size": 24,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e1bdae2cf861270c23472b25c3f9b33828aab66ecf6f7437f123083d3752fd50"
+    },
+    {
+      "path": "home/alice/notes.txt",
+      "size": 27,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e0c6a4c584e0a7205e92e93ea6286e028f61f9d37c93c34b5b02475ad19fcc18"
+    },
+    {
+      "path": "home/deploy",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "home/deploy/.ssh",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "home/deploy/.ssh/authorized_keys",
+      "size": 64,
+      "mode": 384,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "2b0702971453b3bea6695c8aef3db71ad2706c56b4d2df175749763cb6ed2964"
+    },
+    {
+      "path": "tmp",
+      "size": 0,
+      "mode": 2148532735,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "tmp/.keep",
+      "size": 0,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "usr",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "usr/bin",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "usr/bin/curl",
+      "size": 6156,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "4af245195a72786587434cdd5cbbf2e4705eb299b84e4980dbd29c459940ad4d"
+    },
+    {
+      "path": "usr/bin/find",
+      "size": 47108,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "8cd38d0ee21de9bc63ca026e21c2f1142b4b371ec5d9ce7b7c7d19407e5bf077"
+    },
+    {
+      "path": "usr/bin/ls",
+      "size": 52262,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "49bfe54af4d0f09e0fb7e94e3c76689c84f4073f2e9fd6cdc3a28dea0572e3c5"
+    },
+    {
+      "path": "usr/bin/ps",
+      "size": 31334,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "81445656ca2bf20526a3bc6c7531539e15878b9b537a77675a0ec7404dc968e7"
+    },
+    {
+      "path": "usr/bin/ssh",
+      "size": 11518,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "8bca1ac528683d5beaf3f083b1c70c370e6b2e8aba5be1a1762181029211717d"
+    },
+    {
+      "path": "usr/bin/sudo",
+      "size": 40000,
+      "mode": 8389101,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e346272c2acd4031817021f54c0c03182da1836d1c7b8a65f49db750301152f1"
+    },
+    {
+      "path": "usr/bin/top",
+      "size": 57704,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "2114d60f787b828b8e81f9f99fb5ca0a02089c0d8db39e6dc1c9d80068a6d936"
+    },
+    {
+      "path": "usr/bin/vi",
+      "size": 0,
+      "mode": 134218239,
+      "mtime": "2026-01-01T00:00:00Z",
+      "link": "/usr/bin/vim.basic"
+    },
+    {
+      "path": "usr/lib",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "usr/lib/x86_64-linux-gnu",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "usr/lib/x86_64-linux-gnu/libc.so.6",
+      "size": 90000,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "b135deb82b40a7e700c11237b9bed6528ab3043d0145a1fb34006fc21c989f31"
+    },
+    {
+      "path": "usr/sbin",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "usr/sbin/nginx",
+      "size": 12700,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "1cbdcefe287ba2110e8e1a296a1f48f00acfe8173c342397126d2ebba83aec9d"
+    },
+    {
+      "path": "usr/sbin/sshd",
+      "size": 19554,
+      "mode": 493,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "4ec63a286272d006d2f7bb2dbdfe04af7169903e3f7e2cd55036b2f208a8c8d9"
+    },
+    {
+      "path": "var",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/log",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/log/auth.log",
+      "size": 0,
+      "mode": 416,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "var/log/nginx",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/log/nginx/access.log",
+      "size": 0,
+      "mode": 416,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "var/log/syslog",
+      "size": 0,
+      "mode": 416,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "var/www",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/www/html",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/www/html/assets",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/www/html/assets/app.js",
+      "size": 22,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "2d8f96ec8890f1ec0477631f149bf864360886bd3c5ebdb63e2f02bb74f9c27a"
+    },
+    {
+      "path": "var/www/html/assets/site.css",
+      "size": 15,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "6d6068180a5c710c68c8ee0e290cb9b37b3450492d3f9e3ae46083deb152fbcf"
+    },
+    {
+      "path": "var/www/html/header.php",
+      "size": 22,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "ea52a74cac03bd16541d67bef0f032fc5bd15b060fb18906312c595c47399b32"
+    },
+    {
+      "path": "var/www/html/index.php",
+      "size": 48,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e453b81cf122d7d4f11da168c3be2b18181adb35a35c9d598a1227ea78a7418f"
+    },
+    {
+      "path": "var/www/html/login.php",
+      "size": 26,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "a19cd05dce7feeb81b5f1b7363dca6c10d46a067f7b5f5c3c0cce63ac7e148b6"
+    },
+    {
+      "path": "var/www/html/uploads",
+      "size": 0,
+      "mode": 2147484141,
+      "mtime": "0001-01-01T00:00:00Z"
+    },
+    {
+      "path": "var/www/html/uploads/.keep",
+      "size": 0,
+      "mode": 420,
+      "mtime": "2026-01-01T00:00:00Z",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
